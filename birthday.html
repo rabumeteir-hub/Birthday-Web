@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <img src="images/balloons.png" class="balloons balloons-left" alt="Balloons">
+
+    <img src="images/balloons.png" class="balloons balloons-right" alt="Balloons">
+
+<div class="birthday-container">
+    <img src="images/baby.png" alt="Baby Photo">
+    <p class="line">عيد ميلاد حلو لأحلى دكتور بالعالم ❤️</p>
+
+<p class="line">وجودك بحياتي من أحلى الأشياء اللي صارت إلي من لما دخلت حياتي كل شي صار أحلى ومعناه أكبر.</p>
+
+<p class="line">شكرًا إنك بتحبني بكل الطرق وبتدعمني حتى وقت ما تكون الأمور صعبة دايمًا بتذكرني إني مش لحالي.</p>
+
+<p class="line">إنت بتخلي الأيام العادية تصير حلوة بس بوجودك.</p>
+
+<p class="line">ممتنة لكل ضحكة ضحكناها سوا ولكل ذكرى عملناها ولكل مرة بسمع فيها صوتك.</p>
+
+<p class="line">طيبتك واهتمامك من أكتر الأشياء اللي بتخليني أتعلّق فيك وأحبك أكتر ❤️.</p>
+
+<p class="line">شكرًا إنك شريكي وأقرب حد إلي وأغلى نعمة بحياتي.</p>
+
+<p class="line">محظوظة إني بناديك حبيبي ودكتوري، اليوم وكل يوم إن شاء الله.</p>
+
+<p class="line">اللّه يخليلي إياك ويجمعنا على خير يا روحي.</p>
+
+<p class="line">كل عام وإنت بألف خير حبيبي، بحبك أكتر مما الكلمات بتقدر توصف ❣️.</p>
+
+<button id="questionBtn">One last question... 💌</button>
+
+<div id="questionBox" style="display: none;">
+
+    <h2>Will you love me forever? 💖</h2>
+
+    <div class="buttons">
+
+    <button id="yesBtn">Yes, I promise 💖</button>
+ 
+    <div id="noMessage">🤨 Excuse me?!</div>
+    <button id="noBtn">I don't know</button>
+
+</div>
+
+<div id="loveMessage">
+
+    Of course you'll love me forever 😌
+
+</div>
+
+</div>
+
+</div>
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+<script>
+
+window.onload = function () {
+
+    confetti({
+
+        particleCount: 250,
+        spread: 150,
+        startVelocity: 40,
+        scalar: 1.2,
+        origin: { y: 0.5 }
+
+    });
+
+};
+
+</script>
+</body>
+</html>
